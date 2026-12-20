@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://arslanvolkan006-byte.github.io/obdusta/sitemap.xml
+Sitemap: https://arslanvolkan006-byte.github.io/sitemap.xml
