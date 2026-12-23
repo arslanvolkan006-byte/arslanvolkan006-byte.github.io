@@ -1,6 +1,4 @@
-# OBD Usta web sitesi
+# Taşındı
 
-https://arslanvolkan006-byte.github.io/
-
-Bu depodaki dosyalar otomatik üretilir; elle düzenleme. Sayfaların kaynağı
-uygulama deposundaki `website/` klasöründedir (`python3 website/build.py`).
+Site artık https://obdusta.github.io/ adresinde. Buradaki sayfalar yalnızca oraya yönlendirir;
+mağazalarda eski adres kalmadığından emin olmadan bu depoyu silme.
